@@ -12,6 +12,6 @@ public class Industry
     public int DisplayOrder { get; set; }
 
     public ICollection<Project> Projects { get; set; } = new List<Project>();
-    public ICollection<ProjectRequest> Requests { get; set; } = new List<ProjectRequest>();
+    //public ICollection<ProjectRequest> Requests { get; set; } = new List<ProjectRequest>();
 }
 }

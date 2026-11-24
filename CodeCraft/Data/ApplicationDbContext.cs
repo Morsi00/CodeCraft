@@ -1,11 +1,12 @@
-﻿using Microsoft.EntityFrameworkCore;
-using CodeCraft.Models;
+﻿using CodeCraft.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 
 namespace CodeCraft.Data
 {
-    public class ApplicationDbContext: DbContext
+    public class ApplicationDbContext: IdentityDbContext<ApplicationUser>
     {
-        public DbSet<Admin> Admins { get; set; }
+        public DbSet<ApplicationUser> ApplicationUser { get; set; }
         public DbSet<Industry> Industries { get; set; }
         public DbSet<Project> Projects { get; set; }
         public DbSet<ProjectCapability> ProjectCapabilities { get; set; }
