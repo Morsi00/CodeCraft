@@ -464,6 +464,9 @@ namespace CodeCraft.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<int>("DisplayOrder")
+                        .HasColumnType("int");
+
                     b.Property<string>("FullName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -476,6 +479,18 @@ namespace CodeCraft.Migrations
 
                     b.Property<string>("JobTitle")
                         .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("PrimaryTech")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("RoleBadge")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Seniority")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Specialty")
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");

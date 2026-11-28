@@ -2,8 +2,9 @@
 
 using CodeCraft.Data;
 using CodeCraft.Models;
-using CodeCraft.Services;
 using CodeCraft.Repositories;
+using CodeCraft.Services;
+using CodeCraft.UnitOfWork;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -36,7 +37,11 @@ namespace CodeCraft
             builder.Services.AddScoped<ProjectRequestRepository_I, ProjectRequestRepository_C>();
             builder.Services.AddScoped<ProjectRequestService_I, ProjectRequestService_C>();
 
-
+            builder.Services.AddScoped<UnitOfWork_I, UnitOfWork_C>();
+            builder.Services.AddScoped<ProjectService_I, ProjectService_C>();
+            builder.Services.AddScoped<ServiceService_I, ServiceService_C>();
+            builder.Services.AddScoped<TeamMemberService_I, TeamMemberService_C>();
+            builder.Services.AddScoped<HomeService_I, HomeService_C>();
 
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 
