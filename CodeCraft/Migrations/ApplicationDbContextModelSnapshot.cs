@@ -116,7 +116,7 @@ namespace CodeCraft.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Industries");
+                    b.ToTable("Industries", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.Project", b =>
@@ -172,7 +172,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("ServiceId");
 
-                    b.ToTable("Projects");
+                    b.ToTable("Projects", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectCapability", b =>
@@ -203,7 +203,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("ProjectId");
 
-                    b.ToTable("ProjectCapabilities");
+                    b.ToTable("ProjectCapabilities", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectClientBenefit", b =>
@@ -234,7 +234,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("ProjectId");
 
-                    b.ToTable("ProjectClientBenefits");
+                    b.ToTable("ProjectClientBenefits", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectDetail", b =>
@@ -271,7 +271,7 @@ namespace CodeCraft.Migrations
                     b.HasIndex("ProjectId")
                         .IsUnique();
 
-                    b.ToTable("ProjectDetails");
+                    b.ToTable("ProjectDetails", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectHighlight", b =>
@@ -302,7 +302,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("ProjectId");
 
-                    b.ToTable("ProjectHighlights");
+                    b.ToTable("ProjectHighlights", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectImage", b =>
@@ -333,7 +333,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("ProjectId");
 
-                    b.ToTable("ProjectImages");
+                    b.ToTable("ProjectImages", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectRequest", b =>
@@ -380,7 +380,7 @@ namespace CodeCraft.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ProjectRequests");
+                    b.ToTable("ProjectRequests", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.ProjectSkill", b =>
@@ -395,7 +395,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("SkillId");
 
-                    b.ToTable("ProjectSkills");
+                    b.ToTable("ProjectSkills", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.RequestImage", b =>
@@ -424,7 +424,7 @@ namespace CodeCraft.Migrations
 
                     b.HasIndex("RequestId");
 
-                    b.ToTable("RequestImages");
+                    b.ToTable("RequestImages", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.Service", b =>
@@ -453,7 +453,7 @@ namespace CodeCraft.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Services");
+                    b.ToTable("Services", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.TeamMember", b =>
@@ -495,7 +495,7 @@ namespace CodeCraft.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("TeamMembers");
+                    b.ToTable("TeamMembers", (string)null);
                 });
 
             modelBuilder.Entity("CodeCraft.Models.TeamSkill", b =>
@@ -518,7 +518,7 @@ namespace CodeCraft.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("TeamSkills");
+                    b.ToTable("TeamSkills", (string)null);
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>

@@ -18,5 +18,12 @@ namespace CodeCraft.Repositories
                 .OrderBy(s => s.DisplayOrder)
                 .ToListAsync();
         }
+
+        public async Task<int> GetPublishedCountAsync()
+        {
+            return await _dbSet
+                .AsNoTracking()
+                .CountAsync(s => s.IsActive);
+        }
     }
 }

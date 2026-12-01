@@ -12,12 +12,18 @@ namespace CodeCraft.UnitOfWork
         public ServiceRepository_I Services { get; private set; }
         public TeamMemberRepository_I TeamMembers { get; private set; }
 
+        public IndustryRepository_I Industrys { get; private set; } 
+
+        public ProjectRequestRepository_I ProjectRequests { get; private set; }
+
         public UnitOfWork_C(ApplicationDbContext context)
         {
             _context = context;
             Projects = new ProjectRepository_C(_context);
             Services = new ServiceRepository_C(_context);
             TeamMembers = new TeamMemberRepository_C(_context);
+            Industrys = new IndustryRepository_C(_context);
+            ProjectRequests = new ProjectRequestRepository_C(_context);
         }
 
         public GenericRepository_I<T> Repository<T>() where T : class

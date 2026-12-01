@@ -4,6 +4,7 @@ using CodeCraft.Data;
 using CodeCraft.Models;
 using CodeCraft.Repositories;
 using CodeCraft.Services;
+using CodeCraft.Services.Admin.Dashboard;
 using CodeCraft.UnitOfWork;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
@@ -42,6 +43,8 @@ namespace CodeCraft
             builder.Services.AddScoped<ServiceService_I, ServiceService_C>();
             builder.Services.AddScoped<TeamMemberService_I, TeamMemberService_C>();
             builder.Services.AddScoped<HomeService_I, HomeService_C>();
+            
+            builder.Services.AddScoped<IDashboardService, DashboardService>();
 
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 
